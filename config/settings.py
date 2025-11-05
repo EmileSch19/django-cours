@@ -41,7 +41,8 @@ INSTALLED_APPS = [
     "products",
     "rest_framework",
     "django_filters",
-    "drf_spectacular"
+    "drf_spectacular",
+    "products",
 ]
 
 REST_FRAMEWORK = {
